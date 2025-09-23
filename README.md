@@ -4,7 +4,7 @@ Este é um projeto simples e divertido para organizar um sorteio de amigo secret
 ## Funcionalidades
 
 -   **Lista de nomes**: Os participantes podem montar uma lista de amigos diretamente na página.
--   **Sorteio**: O sorteio gera o nome do amigo secreto
+-   **Sorteio**: O sorteio gera o nome do amigo secreto.
 -   **Validação de Entrada**: O programa garante que o campo de nome não esteja vazio.
 -   **Alerta de Repetição**: Se um nome já foi adicionado, o programa emite um aviso para evitar duplicações na lista.
 -   **Reinício Rápido**: O botão de "Reiniciar" permite que um novo sorteio seja iniciado a qualquer momento, limpando a lista atual.
