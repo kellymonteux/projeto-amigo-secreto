@@ -26,8 +26,7 @@ Basta abrir o site, adicionar os nomes dos participantes e seguir as instruçõe
 <img width="1804" height="861" alt="Captura de Tela (639)" src="https://github.com/user-attachments/assets/19ce2787-01f5-4bbf-ada0-435d83852cca" />
 
 # Autores
-
-<img src=("![Foto Kelly](https://github.com/user-attachments/assets/cbe4eb5d-6246-4540-bd7e-3b457b18ebf1)")width="500">
+![Foto Kelly](https://github.com/user-attachments/assets/cbe4eb5d-6246-4540-bd7e-3b457b18ebf1)
 
 
 
