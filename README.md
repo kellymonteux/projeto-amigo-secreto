@@ -9,8 +9,6 @@ Este é um projeto simples e divertido para organizar um sorteio de amigo secret
 -   **Alerta de Repetição**: Se um nome já foi adicionado, o programa emite um aviso para evitar duplicações na lista.
 -   **Reinício Rápido**: O botão de "Reiniciar" permite que um novo sorteio seja iniciado a qualquer momento, limpando a lista atual.
 -    **Revelação secreta**: Cada nome sorteado fica na tela por 3 segundos.
--   **Novo Sorteio**: O botão de "Reiniciar" permite começar um novo sorteio a qualquer momento.
-
 
 ## Tecnologias Utilizadas
 
