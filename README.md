@@ -8,7 +8,7 @@ Este é um projeto simples e divertido para organizar um sorteio de amigo secret
 -   **Validação de Entrada**: O programa garante que o campo de nome não esteja vazio.
 -   **Alerta de Repetição**: Se um nome já foi adicionado, o programa emite um aviso para evitar duplicações na lista.
 -   **Reinício Rápido**: O botão de "Reiniciar" permite que um novo sorteio seja iniciado a qualquer momento, limpando a lista atual.
--    **Revelação secreta**: Cada nome sorteado fica na tela por 3 segundos.
+-    **Revelação**: Cada nome sorteado fica na tela por 3 segundos.
 
 ## Tecnologias Utilizadas
 
@@ -24,5 +24,11 @@ Basta abrir o site, adicionar os nomes dos participantes e seguir as instruçõe
 <img width="1832" height="903" alt="Captura de Tela (632)" src="https://github.com/user-attachments/assets/4c8dacfd-54d9-47c5-9129-b951d76a5ea1" />)
 <img width="1810" height="905" alt="Captura de Tela (633)" src="https://github.com/user-attachments/assets/8820148a-5820-4b3c-8ae1-f92b6726b0cf" />
 <img width="1804" height="861" alt="Captura de Tela (639)" src="https://github.com/user-attachments/assets/19ce2787-01f5-4bbf-ada0-435d83852cca" />
+
+---
+## Autores
+<a href="https://github.com/kellymonteux"><img src="https://github.com/kellymonteux.png" width="100px;"></a>
+<br>
+**[Kelly](https://github.com/kellymonteux)**
 
 
