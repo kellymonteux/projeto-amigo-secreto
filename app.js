@@ -51,6 +51,9 @@ function sortearAmigo() {
     // Remove o amigo sorteado da lista temporária para que ele não seja sorteado novamente
     amigosParaSorteio.splice(indiceAleatorio, 1);
 
+    let listaAmigosElemento = document.getElementById('listaAmigos');
+    listaAmigosElemento.innerHTML = '';
+
     let itemResultado = document.createElement('li');
     itemResultado.textContent = `O amigo sorteado foi: ${amigoSorteado}`;
     
