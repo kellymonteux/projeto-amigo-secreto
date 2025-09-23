@@ -25,9 +25,4 @@ Basta abrir o site, adicionar os nomes dos participantes e seguir as instruçõe
 <img width="1810" height="905" alt="Captura de Tela (633)" src="https://github.com/user-attachments/assets/8820148a-5820-4b3c-8ae1-f92b6726b0cf" />
 <img width="1804" height="861" alt="Captura de Tela (639)" src="https://github.com/user-attachments/assets/19ce2787-01f5-4bbf-ada0-435d83852cca" />
 
-# Autores
-width=115><br><sub>Kelly Monte</sub>](![Foto Kelly](https://github.com/user-attachments/assets/55a75f2f-ed3f-4dea-8f14-cf2e24a65df8)
-) |
-| :---: | :---: | :---: |
-
 
