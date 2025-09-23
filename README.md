@@ -27,7 +27,7 @@ Basta abrir o site, adicionar os nomes dos participantes e seguir as instruçõe
 
 # Autores
 
-<img src="![Foto Kelly](https://github.com/user-attachments/assets/cbe4eb5d-6246-4540-bd7e-3b457b18ebf1)" width="500">
+<img src=("![Foto Kelly](https://github.com/user-attachments/assets/cbe4eb5d-6246-4540-bd7e-3b457b18ebf1)")width="500">
 
 
 
