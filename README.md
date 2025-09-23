@@ -21,7 +21,7 @@ Este é um projeto simples e divertido para organizar um sorteio de amigo secret
 
 Basta abrir o site, adicionar os nomes dos participantes e seguir as instruções na tela para realizar o sorteio.
 
-<img width="1832" height="903" alt="Captura de Tela (632)" src="https://github.com/user-attachments/assets/4c8dacfd-54d9-47c5-9129-b951d76a5ea1" />)
+<img width="1832" height="903" alt="Captura de Tela (632)" src="https://github.com/user-attachments/assets/4c8dacfd-54d9-47c5-9129-b951d76a5ea1" />
 <img width="1810" height="905" alt="Captura de Tela (633)" src="https://github.com/user-attachments/assets/8820148a-5820-4b3c-8ae1-f92b6726b0cf" />
 <img width="1824" height="900" alt="Captura de Tela (641)" src="https://github.com/user-attachments/assets/e87643ae-f2c8-4989-8fdb-eaa64b9e709b" />
 
